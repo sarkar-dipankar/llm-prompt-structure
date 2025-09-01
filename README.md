@@ -1,4 +1,4 @@
-# Chronological Survey of LLM Prompt Structuring Techniques
+# LLM Prompt Structuring Techniques
 
 This repository serves as a chronological survey of Large Language Model (LLM) prompt structuring techniques, documenting the evolution of prompt engineering from its early days to current advanced methodologies. Each entry includes a link to the original research and a summary in the [articles](./articles) directory that outlines the algorithm and contrasts it with other work.
 
