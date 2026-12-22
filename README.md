@@ -1,5 +1,7 @@
 # LLM Prompt Structuring Techniques
 
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue)](LICENSE)
+
 This repository serves as a chronological survey of Large Language Model (LLM) prompt structuring techniques, documenting the evolution of prompt engineering from its early days to current advanced methodologies. Each entry includes a link to the original research and a summary in the [articles](./articles) directory that outlines the algorithm and contrasts it with other work.
 
 The links.md file contains a more comprehensive collection of resources on prompt engineering, including academic papers, industry guides, and best practices.
@@ -188,6 +190,12 @@ The links.md file contains a more comprehensive collection of resources on promp
 
 This survey is a living document. If you have suggestions for additional papers or improvements to existing summaries, please feel free to open an issue or submit a pull request.
 
+## Releasing
+
+1. Update `CHANGELOG.md`: move the `[Unreleased]` entries under a new `## [X.Y.Z] - YYYY-MM-DD` heading.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The Release workflow publishes a GitHub Release with that changelog section as its notes. It fails if the section is missing.
+
 ## License
 
-This work is licensed under a Creative Commons Attribution 4.0 International License.
+This work is licensed under a Creative Commons Attribution 4.0 International License ([CC BY 4.0](LICENSE)).
